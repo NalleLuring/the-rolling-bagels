@@ -543,7 +543,7 @@ ul { list-style: none; }
 .about__link:hover, .about__link[aria-current="true"] { border-bottom-color: currentColor; }
 
 .about-sec { padding: 40px 16px 48px; scroll-margin-top: 56px; }
-.about-sec--catering { background: var(--cream); }
+.about-sec--catering { background: var(--paper); }   /* samma ljusgula som Menu och About */
 
 .about-sec__title {
   margin-bottom: 24px;
